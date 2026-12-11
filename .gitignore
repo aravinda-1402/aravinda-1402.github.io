@@ -15,3 +15,8 @@ dist/
 build/
 output/
 .playwright-cli/
+
+# Private EB-1A / content-prep notes: keep local, never publish
+EVIDENCE_ROADMAP.md
+CONTENT_AUDIT.md
+CONTENT_UPDATE.md
