@@ -136,6 +136,7 @@ input[type=search]{padding:10px 12px 10px 40px;border-radius:40px;font-size:14px
 .job summary{font-size:16px;color:var(--muted);font-weight:400}
 .when,.entry .kicker{padding-top:6px}
 #intuit .when{color:var(--link);font-weight:600}
+.when .where{display:block;margin-top:4px;color:var(--muted);font-weight:400;font-size:13px}
 .education-grid article{display:flex;align-items:start;gap:20px}
 .education-grid img{object-fit:contain;border-radius:8px;background:white;padding:4px}
 .education-grid p{margin-block:5px}
