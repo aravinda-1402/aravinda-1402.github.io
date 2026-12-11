@@ -433,3 +433,5 @@ footer a{color:var(--ink)}
   .record .publication p{margin:2pt 0;line-height:1.24}
   .record .publication summary{font-size:10pt}
 }
+
+.about-lead{font-size:clamp(17px,1.4vw,19px);line-height:1.6;max-width:44em;color:var(--ink);margin:0 0 30px}
